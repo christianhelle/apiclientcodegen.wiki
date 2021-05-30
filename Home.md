@@ -48,17 +48,6 @@ The **NSwag** code generator produces code that depends on the [Newtonsoft.Json]
 This Visual Studio Extension will automatically add the required NuGet packages that the generated code depends on
 
 
-## Screenshots
-
-![Add - API Client from OpenAPI Specification](images/add-new-menu.png)
-
-![Enter URL to OpenAPI Specification](images/add-new-dialog.png)
-
-![Solution Explorer Context Menus](images/solution-explorer-context-menu.jpg)
-
-![NSwag Studio Context Menu](images/nswagstudio-context-menu.jpg)
-
-
 ### Settings
 
 This extension will by default make some assumptions on the installation paths for **Java**, **NSwag** and **NPM** but also provides option pages for configuring this. The **Swagger Codegen CLI** and the **OpenAPI Generator** JAR files are by default downloaded to the user TEMP folder but it is also possible to specify to use existing JAR files
