@@ -47,41 +47,6 @@ The **NSwag** code generator produces code that depends on the [Newtonsoft.Json]
 
 This Visual Studio Extension will automatically add the required NuGet packages that the generated code depends on
 
-
-### Settings
-
-This extension will by default make some assumptions on the installation paths for **Java**, **NSwag** and **NPM** but also provides option pages for configuring this. The **Swagger Codegen CLI** and the **OpenAPI Generator** JAR files are by default downloaded to the user TEMP folder but it is also possible to specify to use existing JAR files
-
-![Options - General](images/options-general.png)
-
-Supports customising how AutoRest generates code based on the C# generator settings that the AutoRest CLI tool provides
-
-![Options - AutoRest](images/options-autorest.png)
-
-Supports customising how NSwag generates code using the properties exposed by the NSwag NuGet package
-
-![Options - NSwag](images/options-nswag.png)
-
-Supports customising how the **.nswag** file is generated using a subset of the options available in NSwag Studio
-
-![Options - NSwag Studio](images/options-nswagstudio.png)
-
-This extension collects errors and tracks feature usages to a service called [Exceptionless](https://exceptionless.com). This is done anonymously using a support key and a generated anonymous identity based on a secure hash of username@host
-
-![Options - Analytics](images/support-key.png)
-
-
-### Visual Studio for Mac
-
-![Add - API Client from OpenAPI Specification](images/vsmac-add-new-menu.png)
-
-![Enter URL to OpenAPI Specification](images/vsmac-add-new-dialog.png)
-
-![Solution Explorer Context Menus](images/vsmac-generate-code.png)
-
-![NSwag Studio Context Menu](images/vsmac-nswag-studio.png)
-
-
 ## Installation
 
 The Visual Studio extension can be installed directly from Visual Studio 2017 or 2019 via the **Extensions Dialog Box**. The process is best described in the official Microsoft documentation for [Managing extensions for Visual Studio](https://docs.microsoft.com/en-us/visualstudio/ide/finding-and-using-visual-studio-extensions?view=vs-2019)
