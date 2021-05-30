@@ -63,63 +63,26 @@ Here's what you need to do:
 
 - Open the Visual Studio for Mac **Extension Manager**
 - You can do this from the menu **Visual Studio** -> **Extentions**
-
-![Open Extensions Dialog Box](images/vsmac-extensions-menu.png)
-
 - Select the **Gallery** Tab
 - Expand the Repository drop down box and select **Manage Repositories**
-
-![Manage Repositories](images/vsmac-extensions-manage-repositories.png)
-
 - Press on the **Add** button to add a new custom extension repository
-
-![Manage Repositories](images/vsmac-extensions-repositories.png)
-
 - Register an online repository at **https://christianhelle.com/vsmac/main.mrep**
 - Click **OK**
-
-![Add Repository](images/vsmac-extensions-add-repository.png)
-
 - Now my extension repository is added to the list
 - Make sure that this is enabled (indicated by a check box)
-
-![Add Repository Dialog](images/vsmac-extensions-added-repository.png)
-
 - You should now be able to see my extensions from the **Gallery** tab
-
-![Added Repository](images/vsmac-extensions-gallery.png)
-
 - By adding my extension repository you will be able to conveniently update my extension using the Visual Studio for Mac Extension Manager
-
-![Add Repository](images/vsmac-updates.png)
-
-![Add Repository](images/vsmac-update-install.png)
-
-![Add Repository](images/vsmac-update-install-progress.png)
 
 ### Installing the **.mpack** file directly
 
 Here's what you need to do:
 - Download the latest **.mpack file** from the [Latest Github Release](https://github.com/christianhelle/apiclientcodegen/releases/latest)
 - Now from within Visual Studio for Mac you need to launch the **Extensions Dialog Box**. You can do this from the menu **Visual Studio** -> **Extentions**
-
-![Open Extensions Dialog Box](images/vsmac-extensions-menu.png)
-
 - Click on the **Install from File** button
-
-![Manually install .mpack file](images/vsmac-extensions-install.png)
-
 - Browse to the .mpack file and select it. You will be prompted with a confirmation dialog
-
-![Confirm .mpack file install](images/vsmac-extensions-install-confirm.png)
-
 - Click **Install** and restart Visual Studio for Mac
 - To Verify that the Add-in was installed you can re-open the Extensions Dialog Box, select the **Installed** tab and expand the **IDE Extensions**. You should be able to see the **REST API Client Code Generator**.
-
 - Uninstalling the Add-in is done in this same dialog box by clicking the **Uninstall** button
-
-![Manually uninstall Add-in](images/vsmac-extensions-uninstall.png)
-
 
 ## Cross Platform Command Line Tool
 All custom tools mentioned above are also implemented in a cross platform command line application
